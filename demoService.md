@@ -1,1 +1,1 @@
-这个项目是自己写的模版项目，目前集成了swagger,动态corn,liquibase，其他功能慢慢添加吧
+这个项目是自己写的模版项目，目前集成了swagger,动态corn,liquibase，springSecurity，auth2其他功能慢慢添加吧
